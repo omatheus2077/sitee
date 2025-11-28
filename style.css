@@ -1,0 +1,134 @@
+/* Paleta de Cores Inspirada no Leis Municipais: */
+/* Azul Principal: #0a4f9d */
+/* Azul Claro (Destaque): #1a71c8 */
+/* Cinza do Fundo: #f8f8f8 */
+/* Cinza da Borda: #e1e1e1 */
+
+/* Configurações Globais */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Fonte mais profissional */
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8; /* Fundo muito claro */
+    color: #333;
+}
+
+/* Cabeçalho e Navegação */
+header {
+    background-color: #0a4f9d; /* Azul Escuro Principal */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 3px solid #1a71c8; /* Borda de destaque */
+}
+
+header h1 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 2em;
+    font-weight: 500; /* Não tão bold */
+}
+
+nav {
+    padding: 10px 0;
+    background-color: #1a71c8; /* Azul um pouco mais claro para a barra de navegação */
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    margin: 0 5px;
+    border-radius: 0; /* Remove o border-radius para um look mais quadrado */
+    transition: background-color 0.3s;
+    font-size: 0.95em;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #0a4f9d; /* Volta ao azul escuro no hover */
+}
+
+nav a.active {
+    background-color: #fff; /* Fundo branco para a página ativa */
+    color: #0a4f9d; /* Texto azul escuro na página ativa */
+    font-weight: 600;
+}
+
+/* Conteúdo Principal */
+main {
+    max-width: 960px; /* Largura um pouco maior */
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #e1e1e1; /* Borda sutil */
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05); /* Sombra suave */
+}
+
+h2, h3 {
+    color: #0a4f9d; /* Títulos em Azul Escuro */
+    border-bottom: 2px solid #e1e1e1; /* Linha divisória cinza sutil */
+    padding-bottom: 8px;
+    margin-top: 30px;
+}
+
+/* Parágrafos e Listas */
+p {
+    text-align: justify; /* Justificado para look formal */
+}
+
+ul {
+    list-style-type: disc;
+    margin-left: 25px;
+}
+
+/* Artigos/Caixas de Conteúdo */
+article {
+    border: 1px solid #e1e1e1;
+    border-left: 5px solid #1a71c8; /* Borda de destaque azul claro */
+    padding: 15px;
+    margin-bottom: 20px;
+    background-color: #ffffff;
+    border-radius: 4px;
+}
+
+article h4 {
+    color: #1a71c8;
+    margin-top: 0;
+}
+
+/* Tabela (para a página Sobre) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 0.95em;
+}
+
+table, th, td {
+    border: 1px solid #e1e1e1;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #f2f2f2;
+    color: #333;
+    width: 30%;
+    font-weight: 600;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 15px 0;
+    background-color: #333;
+    color: #e1e1e1;
+    margin-top: 40px;
+    font-size: 0.85em;
+}
